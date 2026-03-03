@@ -1,0 +1,4 @@
+项目名称：{{project_name}}
+采购方：{{company_name}}
+预算金额：{{amount}}
+日期：{{today}}
